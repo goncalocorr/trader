@@ -2,13 +2,13 @@
 
 **Capital:** 25.00 USDT (+0.0% desde o início, 25.00 USDT)  
 **Só guardar BTC no mesmo período:** -39.8%  
-**Atualizado:** 2026-12-11 15:02 UTC
+**Atualizado:** 2026-12-12 14:46 UTC
 
 ## Posição
 - Nenhuma moeda: tudo em dinheiro
 - Dinheiro: 25.00 USDT
 
-## Decisão do fecho de 2026-12-10
+## Decisão do fecho de 2026-12-11
 - Mercado (regime do BTC): desligado, só dinheiro
 - Sem ordens
 - Risco: aprovado
@@ -16,10 +16,10 @@
 ## Últimos dias
 | Dia | Capital |
 |---|---|
+| 2026-12-11 | 25.00 |
 | 2026-12-10 | 25.00 |
 | 2026-12-09 | 25.00 |
 | 2026-12-08 | 25.00 |
 | 2026-12-07 | 25.00 |
 | 2026-12-06 | 25.00 |
 | 2026-12-05 | 25.00 |
-| 2026-12-04 | 25.00 |
