@@ -3,21 +3,21 @@
  "cash": 25.0,
  "equity": 25.0,
  "peak": 25.0,
- "day": 20799,
+ "day": 20800,
  "day_start": 25.0,
  "positions": {},
  "px": {
-  "BTCUSDT": 47625.38,
-  "ETHUSDT": 1458.35,
-  "SOLUSDT": 57.11,
-  "BNBUSDT": 449.78,
-  "XRPUSDT": 0.7776,
-  "ADAUSDT": 0.1235,
-  "DOGEUSDT": 0.04758,
-  "LINKUSDT": 7.128
+  "BTCUSDT": 47601.21,
+  "ETHUSDT": 1469.86,
+  "SOLUSDT": 57.47,
+  "BNBUSDT": 449.19,
+  "XRPUSDT": 0.7858,
+  "ADAUSDT": 0.1237,
+  "DOGEUSDT": 0.04789,
+  "LINKUSDT": 7.21
  },
  "halted": false,
- "last_t": 1797033600000,
+ "last_t": 1797120000000,
  "btc_start": 77991.89,
  "historico": [
   [
@@ -190,6 +190,10 @@
   ],
   [
    1797033600000,
+   25.0
+  ],
+  [
+   1797120000000,
    25.0
   ]
  ]
